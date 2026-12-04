@@ -336,7 +336,7 @@
     <div class="legend">
       <span>Max Score: 75 SP</span>
       <span>Thriving: Gap &le; 15 SP</span>
-      <span>Strained: Gap 16–29 SP</span>
+      <span>Strained: Gap 16–34 SP</span>
       <span>Collapse: Gap &ge; 35 SP or 0 SP</span>
     </div>
   </div>
@@ -460,7 +460,7 @@
       } else {
         statusBanner.classList.add("strained");
         statusTitle.textContent = "Strained Society";
-        statusDesc.textContent = `Moderate disparity (${THRIVING_MAX_GAP + 1}–${COLLAPSE_MIN_GAP - 1} SP gap). Structural tension is rising below the 30 SP collapse point.`;
+        statusDesc.textContent = `Moderate disparity (${THRIVING_MAX_GAP + 1}–${COLLAPSE_MIN_GAP - 1} SP gap). Structural tension is rising below the ${COLLAPSE_MIN_GAP} SP collapse point.`;
       }
     }
 
