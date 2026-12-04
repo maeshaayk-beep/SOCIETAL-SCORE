@@ -309,7 +309,7 @@
     <div id="statusBanner" class="status-banner thriving">
       <div class="status-top">
         <span id="statusTitle" class="status-title">Thriving Society</span>
-        <span id="gapPill" class="gap-pill">Disparity Gap: 14 SP</span>
+        <span id="gapPill" class="gap-pill">Disparity Gap: 13 SP</span>
       </div>
       <p id="statusDesc" class="status-desc">
         Equity threshold met (gap &le; 15 SP). All active players hold enough Social Power to sustain collective stability.
@@ -321,19 +321,20 @@
     <div class="metrics">
       <div>
         <div class="metric-label">Highest SP</div>
-        <div class="metric-val" id="maxVal">59 SP</div>
+        <div class="metric-val" id="maxVal">71 SP</div>
       </div>
       <div>
         <div class="metric-label">Lowest SP</div>
-        <div class="metric-val" id="minVal">45 SP</div>
+        <div class="metric-val" id="minVal">58 SP</div>
       </div>
       <div>
         <div class="metric-label">Table Average</div>
-        <div class="metric-val" id="avgVal">54.8 SP</div>
+        <div class="metric-val" id="avgVal">65.5 SP</div>
       </div>
     </div>
 
     <div class="legend">
+      <span>Max Score: 75 SP</span>
       <span>Thriving: Gap &le; 15 SP</span>
       <span>Strained: Gap 16–29 SP</span>
       <span>Collapse: Gap &ge; 30 SP or 0 SP</span>
@@ -346,12 +347,12 @@
     const COLLAPSE_MIN_GAP = 30;
 
     const initialAllPlayers = [
-      { name: "Player 1", sp: 58 },
-      { name: "Player 2", sp: 59 },
-      { name: "Player 3", sp: 57 },
-      { name: "Player 4", sp: 45 },
-      { name: "Player 5", sp: 50 },
-      { name: "Player 6", sp: 50 }
+      { name: "Player 1", sp: 68 },
+      { name: "Player 2", sp: 71 },
+      { name: "Player 3", sp: 65 },
+      { name: "Player 4", sp: 58 },
+      { name: "Player 5", sp: 65 },
+      { name: "Player 6", sp: 65 }
     ];
 
     let allPlayers = JSON.parse(JSON.stringify(initialAllPlayers));
